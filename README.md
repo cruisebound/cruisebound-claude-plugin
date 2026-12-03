@@ -25,7 +25,7 @@ claude mcp add --transport http cruisebound https://mcp.cruisebound.com/claude/m
 | - | - |
 | `.claude-plugin/marketplace.json` | Marketplace that lists the plugin, with its category and search tags |
 | `plugins/cruisebound/.claude-plugin/plugin.json` | Plugin manifest: name, description, keywords and listing links |
-| `plugins/cruisebound/icon.png` | Listing icon |
+| `plugins/cruisebound/.claude-plugin/icon.png` | Listing icon |
 | `plugins/cruisebound/.mcp.json` | The remote MCP server |
 | `plugins/cruisebound/skills/` | The skill that tells Claude how to use the tools |
 | `plugins/cruisebound/README.md` | What users read: what it does, its data, example prompts |
