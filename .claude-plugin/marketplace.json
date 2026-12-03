@@ -1,26 +1,25 @@
 {
-  "name": "example-brand",
+  "name": "cruisebound",
   "owner": {
-    "name": "Example Brand",
-    "email": "support@example.com",
-    "url": "https://www.example.com"
+    "name": "Cruisebound",
+    "url": "https://www.cruisebound.com"
   },
-  "description": "The Example Brand plugin for Claude: find, compare and book cooking classes.",
+  "description": "The Cruisebound plugin for Claude: search, compare and book ocean and river cruises.",
   "plugins": [
     {
-      "name": "example-brand",
-      "source": "./plugins/example-brand",
-      "description": "Find and compare cooking classes near you by cuisine, date, skill level and price, then get a link to book on example.com.",
-      "category": "lifestyle",
+      "name": "cruisebound",
+      "source": "./plugins/cruisebound",
+      "description": "Search and compare ocean and river cruises from the major cruise lines, with prices per person, and get a link to book on cruisebound.com.",
+      "category": "travel",
       "tags": [
-        "cooking classes",
-        "culinary classes",
-        "baking classes",
-        "book a cooking class",
-        "date night",
-        "team building",
-        "gift experience",
-        "Example Brand"
+        "cruise",
+        "cruises",
+        "compare cruises",
+        "cruise deals",
+        "river cruise",
+        "family cruise",
+        "cruise vacation",
+        "Cruisebound"
       ]
     }
   ]
